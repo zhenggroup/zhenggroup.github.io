@@ -107,12 +107,13 @@
     if (!grid) return;
     grid.innerHTML = content.research.map((r,i) => `<article class="research-card reveal" id="${escape(r.id)}"><div class="research-topline"><span>0${i+1}</span></div><div class="research-illustration">${illustrations[i] || ''}</div><h3>${escape(text(r.title))}</h3><p>${escape(text(r.description))}</p><div class="tags">${(r.tags || []).map(tag=>`<span>${escape(tag)}</span>`).join('')}</div><a class="text-link" href="${safeURL('research.html#' + r.href.split('#')[1])}">${language === 'zh' ? '研究详情' : 'Research details'} ↗</a></article>`).join('');
   }
-  function publicationCitation(paper) {
+  function publicationCitation(paper, { journalAndYearOnly = false } = {}) {
     const parts = String(paper.journal || '').match(/^(.+?)(,\s*)((?:19|20)\d{2})(\b.*)$/);
     if (!parts) return inlineHTML(paper.journal);
     const source = inlineHTML(parts[1]);
     const journal = paper.type === 'Book Chapter' ? source : `<em>${source}</em>`;
-    return `${journal}${inlineHTML(parts[2])}<strong>${parts[3]}</strong>${inlineHTML(parts[4])}`;
+    const journalAndYear = `${journal}${inlineHTML(parts[2])}<strong>${parts[3]}</strong>`;
+    return journalAndYearOnly ? journalAndYear : journalAndYear + inlineHTML(parts[4]);
   }
   function renderPublications() {
     const grid = $('#publication-grid');
@@ -195,7 +196,7 @@
       return `<li><a class="home-paper" href="${safeURL('publications.html#paper-' + number)}">
         ${paper.image ? `<img src="${safeURL(paper.image)}" alt="" width="90" height="66" loading="lazy" decoding="async">` : ''}
         <span class="home-paper-copy">
-          <span class="home-item-meta">${publicationCitation(paper)}</span>
+          <span class="home-item-meta">${publicationCitation(paper, { journalAndYearOnly: true })}</span>
           <span class="home-item-title" lang="en">${inlineHTML(paper.title)}</span>
         </span>
       </a></li>`;
