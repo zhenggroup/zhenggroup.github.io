@@ -1,22 +1,22 @@
 {
-  "lastUpdated": "2026-11-28T09:36:25.986Z",
+  "lastUpdated": "2026-11-29T09:38:26.694Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
   "citations": {
     "10.1021/acselectrochem.6c00329": 2,
-    "10.1021/acselectrochem.6c00264": 1,
+    "10.1021/acselectrochem.6c00264": 2,
     "10.1021/acscatal.6c03395": 0,
     "10.1021/acs.jpcc.6c00506": 0,
     "10.1021/acselectrochem.6c00058": 5,
     "10.1016/j.electacta.2026.148501": 4,
-    "10.1021/jacs.6c01756": 11,
+    "10.1021/jacs.6c01756": 12,
     "10.1021/acs.chemmater.5c01720": 7,
-    "10.1111/jmi.13401": 6,
+    "10.1111/jmi.13401": 7,
     "10.1021/jacsau.5c01196": 17,
     "10.1126/sciadv.adv8650": 16,
     "10.1021/acscatal.5c04802": 8,
-    "10.1007/s43939-025-00393-6": 36,
+    "10.1007/s43939-025-00393-6": 37,
     "10.1021/acs.jpcc.5c02770": 7,
     "10.1021/acsaenm.5c00053": 0,
     "10.1002/adfm.202414041": 29,
@@ -25,9 +25,9 @@
     "10.1021/acsenergylett.4c01869": 31,
     "10.1063/5.0191316": 38,
     "10.1002/cssc.202301926": 47,
-    "10.1002/adma.202311256": 173,
+    "10.1002/adma.202311256": 174,
     "10.1149/2754-2734/acff0b": 15,
-    "10.1021/acsenergylett.3c00366": 318,
+    "10.1021/acsenergylett.3c00366": 319,
     "10.1002/cmtd.202200042": 41,
     "10.1002/anse.202200070": 8,
     "10.1002/asia.202200384": 21,
@@ -36,15 +36,15 @@
     "10.1201/9781003206507-5": 0,
     "10.1002/9783527828562.ch1": 2,
     "10.1039/D1NR03294A": 125,
-    "10.1021/acsenergylett.1c01350": 418,
+    "10.1021/acsenergylett.1c01350": 420,
     "10.1021/acsami.1c03240": 114,
     "10.1016/j.isci.2021.102342": 19,
     "10.1002/smll.202007768": 21,
-    "10.1016/j.apcatb.2020.119857": 229,
+    "10.1016/j.apcatb.2020.119857": 230,
     "10.1016/j.cej.2020.127900": 40,
-    "10.1021/acsenergylett.0c01958": 316,
+    "10.1021/acsenergylett.0c01958": 317,
     "10.1039/D0TA06281B": 34,
-    "10.1002/aenm.201903490": 77,
+    "10.1002/aenm.201903490": 78,
     "10.1016/j.apcatb.2020.118927": 42,
     "10.1021/acscatal.9b03790": 527,
     "10.1016/j.apcatb.2019.117824": 33,
@@ -60,7 +60,7 @@
     "10.1002/ente.201600659": 30,
     "10.1021/acscatal.6b02765": 52,
     "10.1039/C6CC07212G": 62,
-    "10.1016/j.jelechem.2016.08.004": 108,
+    "10.1016/j.jelechem.2016.08.004": 109,
     "10.1002/cctc.201500774": 18,
     "10.1039/C4CC06195K": 17,
     "10.1039/C4CC04726E": 44,
@@ -77,8 +77,8 @@
       "field_citation_ratio": null
     },
     "10.1021/acselectrochem.6c00264": {
-      "times_cited": 1,
-      "recent_citations": 1,
+      "times_cited": 2,
+      "recent_citations": 2,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -107,8 +107,8 @@
       "field_citation_ratio": null
     },
     "10.1021/jacs.6c01756": {
-      "times_cited": 11,
-      "recent_citations": 11,
+      "times_cited": 12,
+      "recent_citations": 12,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -119,8 +119,8 @@
       "field_citation_ratio": null
     },
     "10.1111/jmi.13401": {
-      "times_cited": 6,
-      "recent_citations": 6,
+      "times_cited": 7,
+      "recent_citations": 7,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -143,8 +143,8 @@
       "field_citation_ratio": null
     },
     "10.1007/s43939-025-00393-6": {
-      "times_cited": 36,
-      "recent_citations": 36,
+      "times_cited": 37,
+      "recent_citations": 37,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -164,19 +164,19 @@
       "times_cited": 29,
       "recent_citations": 28,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 5.08
+      "field_citation_ratio": 5.05
     },
     "10.1016/j.electacta.2024.145178": {
       "times_cited": 4,
       "recent_citations": 4,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 0.67
+      "field_citation_ratio": 0.66
     },
     "10.1016/j.jcat.2024.115720": {
       "times_cited": 24,
       "recent_citations": 24,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 4.42
+      "field_citation_ratio": 4.4
     },
     "10.1021/acsenergylett.4c01869": {
       "times_cited": 31,
@@ -188,29 +188,29 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.7
+      "field_citation_ratio": 8.67
     },
     "10.1002/cssc.202301926": {
       "times_cited": 47,
       "recent_citations": 41,
       "relative_citation_ratio": 1.96,
-      "field_citation_ratio": 7.83
+      "field_citation_ratio": 7.79
     },
     "10.1002/adma.202311256": {
-      "times_cited": 173,
-      "recent_citations": 145,
+      "times_cited": 174,
+      "recent_citations": 146,
       "relative_citation_ratio": 7.71,
-      "field_citation_ratio": 30.28
+      "field_citation_ratio": 30.33
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
       "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 2.39
+      "field_citation_ratio": 2.38
     },
     "10.1021/acsenergylett.3c00366": {
-      "times_cited": 318,
-      "recent_citations": 230,
+      "times_cited": 319,
+      "recent_citations": 231,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -218,7 +218,7 @@
       "times_cited": 41,
       "recent_citations": 24,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 4.32
+      "field_citation_ratio": 4.31
     },
     "10.1002/anse.202200070": {
       "times_cited": 8,
@@ -236,13 +236,13 @@
       "times_cited": 141,
       "recent_citations": 80,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 17.03
+      "field_citation_ratio": 17
     },
     "10.1016/j.snb.2021.131334": {
       "times_cited": 29,
       "recent_citations": 10,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 3.8
+      "field_citation_ratio": 3.79
     },
     "10.1201/9781003206507-5": {
       "times_cited": 0,
@@ -260,11 +260,11 @@
       "times_cited": 125,
       "recent_citations": 59,
       "relative_citation_ratio": 1.56,
-      "field_citation_ratio": 10.49
+      "field_citation_ratio": 10.47
     },
     "10.1021/acsenergylett.1c01350": {
-      "times_cited": 418,
-      "recent_citations": 185,
+      "times_cited": 420,
+      "recent_citations": 187,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -272,7 +272,7 @@
       "times_cited": 114,
       "recent_citations": 50,
       "relative_citation_ratio": 1.66,
-      "field_citation_ratio": 10.2
+      "field_citation_ratio": 10.19
     },
     "10.1016/j.isci.2021.102342": {
       "times_cited": 19,
@@ -287,20 +287,20 @@
       "field_citation_ratio": 2.12
     },
     "10.1016/j.apcatb.2020.119857": {
-      "times_cited": 229,
-      "recent_citations": 62,
+      "times_cited": 230,
+      "recent_citations": 63,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 22.93
+      "field_citation_ratio": 23
     },
     "10.1016/j.cej.2020.127900": {
       "times_cited": 40,
       "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 3.72
+      "field_citation_ratio": 3.71
     },
     "10.1021/acsenergylett.0c01958": {
-      "times_cited": 316,
-      "recent_citations": 163,
+      "times_cited": 317,
+      "recent_citations": 164,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -311,10 +311,10 @@
       "field_citation_ratio": 2.88
     },
     "10.1002/aenm.201903490": {
-      "times_cited": 77,
-      "recent_citations": 20,
+      "times_cited": 78,
+      "recent_citations": 21,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 5.94
+      "field_citation_ratio": 6.01
     },
     "10.1016/j.apcatb.2020.118927": {
       "times_cited": 42,
@@ -326,7 +326,7 @@
       "times_cited": 527,
       "recent_citations": 187,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 39.92
+      "field_citation_ratio": 39.88
     },
     "10.1016/j.apcatb.2019.117824": {
       "times_cited": 33,
@@ -344,7 +344,7 @@
       "times_cited": 85,
       "recent_citations": 26,
       "relative_citation_ratio": 0.99,
-      "field_citation_ratio": 6.49
+      "field_citation_ratio": 6.48
     },
     "10.1016/j.electacta.2019.04.007": {
       "times_cited": 36,
@@ -356,13 +356,13 @@
       "times_cited": 145,
       "recent_citations": 25,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 12.65
+      "field_citation_ratio": 12.64
     },
     "10.1016/j.snb.2018.10.164": {
       "times_cited": 47,
       "recent_citations": 8,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 3.69
+      "field_citation_ratio": 3.68
     },
     "10.1002/admi.201800849": {
       "times_cited": 102,
@@ -374,13 +374,13 @@
       "times_cited": 181,
       "recent_citations": 31,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 15.91
+      "field_citation_ratio": 15.9
     },
     "10.1002/elan.201800076": {
       "times_cited": 35,
       "recent_citations": 5,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 2.62
+      "field_citation_ratio": 2.61
     },
     "10.1002/celc.201700712": {
       "times_cited": 26,
@@ -407,10 +407,10 @@
       "field_citation_ratio": 4.89
     },
     "10.1016/j.jelechem.2016.08.004": {
-      "times_cited": 108,
-      "recent_citations": 10,
+      "times_cited": 109,
+      "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.39
+      "field_citation_ratio": 8.46
     },
     "10.1002/cctc.201500774": {
       "times_cited": 18,
@@ -446,7 +446,7 @@
       "times_cited": 441,
       "recent_citations": 54,
       "relative_citation_ratio": 2.67,
-      "field_citation_ratio": 33.38
+      "field_citation_ratio": 33.37
     },
     "10.1021/la904264u": {
       "times_cited": 21,
