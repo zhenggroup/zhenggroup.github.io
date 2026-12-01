@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T10:47:32.896Z",
+  "lastUpdated": "2026-12-01T18:18:18.089Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
@@ -164,7 +164,7 @@
       "times_cited": 29,
       "recent_citations": 28,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 5.05
+      "field_citation_ratio": 5.04
     },
     "10.1016/j.electacta.2024.145178": {
       "times_cited": 4,
@@ -188,19 +188,19 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.66
+      "field_citation_ratio": 8.65
     },
     "10.1002/cssc.202301926": {
       "times_cited": 47,
       "recent_citations": 41,
       "relative_citation_ratio": 1.96,
-      "field_citation_ratio": 7.78
+      "field_citation_ratio": 7.77
     },
     "10.1002/adma.202311256": {
       "times_cited": 174,
       "recent_citations": 146,
       "relative_citation_ratio": 7.71,
-      "field_citation_ratio": 30.29
+      "field_citation_ratio": 30.24
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
@@ -224,7 +224,7 @@
       "times_cited": 8,
       "recent_citations": 6,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 1.05
+      "field_citation_ratio": 1.04
     },
     "10.1002/asia.202200384": {
       "times_cited": 21,
@@ -236,7 +236,7 @@
       "times_cited": 141,
       "recent_citations": 80,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 16.98
+      "field_citation_ratio": 16.97
     },
     "10.1016/j.snb.2021.131334": {
       "times_cited": 29,
@@ -290,7 +290,7 @@
       "times_cited": 230,
       "recent_citations": 63,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 22.99
+      "field_citation_ratio": 22.98
     },
     "10.1016/j.cej.2020.127900": {
       "times_cited": 40,
@@ -326,7 +326,7 @@
       "times_cited": 528,
       "recent_citations": 188,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 39.95
+      "field_citation_ratio": 39.93
     },
     "10.1016/j.apcatb.2019.117824": {
       "times_cited": 33,
@@ -368,7 +368,7 @@
       "times_cited": 102,
       "recent_citations": 19,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.96
+      "field_citation_ratio": 8.95
     },
     "10.1016/j.nanoen.2018.08.010": {
       "times_cited": 182,
