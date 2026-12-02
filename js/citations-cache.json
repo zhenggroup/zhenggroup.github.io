@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T18:18:18.089Z",
+  "lastUpdated": "2026-12-02T23:33:03.929Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
@@ -188,7 +188,7 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.65
+      "field_citation_ratio": 8.64
     },
     "10.1002/cssc.202301926": {
       "times_cited": 47,
@@ -200,7 +200,7 @@
       "times_cited": 174,
       "recent_citations": 146,
       "relative_citation_ratio": 7.71,
-      "field_citation_ratio": 30.24
+      "field_citation_ratio": 30.23
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
@@ -272,7 +272,7 @@
       "times_cited": 114,
       "recent_citations": 50,
       "relative_citation_ratio": 1.66,
-      "field_citation_ratio": 10.18
+      "field_citation_ratio": 10.17
     },
     "10.1016/j.isci.2021.102342": {
       "times_cited": 19,
@@ -290,7 +290,7 @@
       "times_cited": 230,
       "recent_citations": 63,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 22.98
+      "field_citation_ratio": 22.97
     },
     "10.1016/j.cej.2020.127900": {
       "times_cited": 40,
@@ -374,7 +374,7 @@
       "times_cited": 182,
       "recent_citations": 32,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 15.98
+      "field_citation_ratio": 15.97
     },
     "10.1002/elan.201800076": {
       "times_cited": 35,
@@ -392,7 +392,7 @@
       "times_cited": 30,
       "recent_citations": 8,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 5.92
+      "field_citation_ratio": 5.91
     },
     "10.1021/acscatal.6b02765": {
       "times_cited": 52,
@@ -410,7 +410,7 @@
       "times_cited": 109,
       "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.46
+      "field_citation_ratio": 8.45
     },
     "10.1002/cctc.201500774": {
       "times_cited": 18,
@@ -446,7 +446,7 @@
       "times_cited": 441,
       "recent_citations": 54,
       "relative_citation_ratio": 2.67,
-      "field_citation_ratio": 33.37
+      "field_citation_ratio": 33.35
     },
     "10.1021/la904264u": {
       "times_cited": 21,
