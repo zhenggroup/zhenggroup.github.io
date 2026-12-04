@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T23:33:03.929Z",
+  "lastUpdated": "2026-12-04T02:40:54.642Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
@@ -176,7 +176,7 @@
       "times_cited": 24,
       "recent_citations": 24,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 4.39
+      "field_citation_ratio": 4.38
     },
     "10.1021/acsenergylett.4c01869": {
       "times_cited": 31,
@@ -194,13 +194,13 @@
       "times_cited": 47,
       "recent_citations": 41,
       "relative_citation_ratio": 1.96,
-      "field_citation_ratio": 7.77
+      "field_citation_ratio": 7.76
     },
     "10.1002/adma.202311256": {
       "times_cited": 174,
       "recent_citations": 146,
       "relative_citation_ratio": 7.71,
-      "field_citation_ratio": 30.23
+      "field_citation_ratio": 30.22
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
@@ -218,7 +218,7 @@
       "times_cited": 41,
       "recent_citations": 24,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 4.31
+      "field_citation_ratio": 4.3
     },
     "10.1002/anse.202200070": {
       "times_cited": 8,
@@ -236,7 +236,7 @@
       "times_cited": 141,
       "recent_citations": 80,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 16.97
+      "field_citation_ratio": 16.96
     },
     "10.1016/j.snb.2021.131334": {
       "times_cited": 29,
@@ -260,7 +260,7 @@
       "times_cited": 125,
       "recent_citations": 59,
       "relative_citation_ratio": 1.56,
-      "field_citation_ratio": 10.46
+      "field_citation_ratio": 10.45
     },
     "10.1021/acsenergylett.1c01350": {
       "times_cited": 421,
@@ -326,7 +326,7 @@
       "times_cited": 528,
       "recent_citations": 188,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 39.93
+      "field_citation_ratio": 39.92
     },
     "10.1016/j.apcatb.2019.117824": {
       "times_cited": 33,
@@ -356,7 +356,7 @@
       "times_cited": 145,
       "recent_citations": 25,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 12.63
+      "field_citation_ratio": 12.62
     },
     "10.1016/j.snb.2018.10.164": {
       "times_cited": 47,
