@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T10:44:32.968Z",
+  "lastUpdated": "2026-12-08T12:34:51.406Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
@@ -31,18 +31,18 @@
     "10.1002/cmtd.202200042": 41,
     "10.1002/anse.202200070": 8,
     "10.1002/asia.202200384": 21,
-    "10.1016/j.matt.2021.12.010": 141,
+    "10.1016/j.matt.2021.12.010": 142,
     "10.1016/j.snb.2021.131334": 30,
     "10.1201/9781003206507-5": 0,
     "10.1002/9783527828562.ch1": 2,
     "10.1039/D1NR03294A": 125,
-    "10.1021/acsenergylett.1c01350": 422,
+    "10.1021/acsenergylett.1c01350": 423,
     "10.1021/acsami.1c03240": 114,
     "10.1016/j.isci.2021.102342": 19,
     "10.1002/smll.202007768": 21,
     "10.1016/j.apcatb.2020.119857": 230,
     "10.1016/j.cej.2020.127900": 40,
-    "10.1021/acsenergylett.0c01958": 319,
+    "10.1021/acsenergylett.0c01958": 320,
     "10.1039/D0TA06281B": 34,
     "10.1002/aenm.201903490": 78,
     "10.1016/j.apcatb.2020.118927": 42,
@@ -66,7 +66,7 @@
     "10.1039/C4CC04726E": 44,
     "10.1039/C4RA08297D": 6,
     "10.1039/C3GC40712H": 31,
-    "10.1002/anie.201007108": 441,
+    "10.1002/anie.201007108": 442,
     "10.1021/la904264u": 21
   },
   "details": {
@@ -164,7 +164,7 @@
       "times_cited": 29,
       "recent_citations": 28,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 5.01
+      "field_citation_ratio": 5
     },
     "10.1016/j.electacta.2024.145178": {
       "times_cited": 4,
@@ -188,19 +188,19 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.59
+      "field_citation_ratio": 8.58
     },
     "10.1002/cssc.202301926": {
       "times_cited": 47,
       "recent_citations": 41,
       "relative_citation_ratio": 1.96,
-      "field_citation_ratio": 7.72
+      "field_citation_ratio": 7.71
     },
     "10.1002/adma.202311256": {
       "times_cited": 175,
       "recent_citations": 147,
       "relative_citation_ratio": 7.71,
-      "field_citation_ratio": 30.23
+      "field_citation_ratio": 30.19
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
@@ -233,16 +233,16 @@
       "field_citation_ratio": null
     },
     "10.1016/j.matt.2021.12.010": {
-      "times_cited": 141,
-      "recent_citations": 80,
+      "times_cited": 142,
+      "recent_citations": 81,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 16.92
+      "field_citation_ratio": 17.03
     },
     "10.1016/j.snb.2021.131334": {
       "times_cited": 30,
       "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 3.91
+      "field_citation_ratio": 3.9
     },
     "10.1201/9781003206507-5": {
       "times_cited": 0,
@@ -263,8 +263,8 @@
       "field_citation_ratio": 10.43
     },
     "10.1021/acsenergylett.1c01350": {
-      "times_cited": 422,
-      "recent_citations": 189,
+      "times_cited": 423,
+      "recent_citations": 190,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -290,7 +290,7 @@
       "times_cited": 230,
       "recent_citations": 63,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 22.93
+      "field_citation_ratio": 22.92
     },
     "10.1016/j.cej.2020.127900": {
       "times_cited": 40,
@@ -299,8 +299,8 @@
       "field_citation_ratio": 3.7
     },
     "10.1021/acsenergylett.0c01958": {
-      "times_cited": 319,
-      "recent_citations": 166,
+      "times_cited": 320,
+      "recent_citations": 167,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -326,13 +326,13 @@
       "times_cited": 529,
       "recent_citations": 189,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 39.95
+      "field_citation_ratio": 39.94
     },
     "10.1016/j.apcatb.2019.117824": {
       "times_cited": 33,
       "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 2.45
+      "field_citation_ratio": 2.44
     },
     "10.1002/smll.201903791": {
       "times_cited": 38,
@@ -443,10 +443,10 @@
       "field_citation_ratio": null
     },
     "10.1002/anie.201007108": {
-      "times_cited": 441,
-      "recent_citations": 54,
+      "times_cited": 442,
+      "recent_citations": 55,
       "relative_citation_ratio": 2.67,
-      "field_citation_ratio": 33.34
+      "field_citation_ratio": 33.42
     },
     "10.1021/la904264u": {
       "times_cited": 21,
