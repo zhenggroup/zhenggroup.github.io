@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T13:55:07.251Z",
+  "lastUpdated": "2026-12-10T16:08:11.825Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
@@ -24,8 +24,8 @@
     "10.1016/j.jcat.2024.115720": 24,
     "10.1021/acsenergylett.4c01869": 33,
     "10.1063/5.0191316": 38,
-    "10.1002/cssc.202301926": 47,
-    "10.1002/adma.202311256": 176,
+    "10.1002/cssc.202301926": 48,
+    "10.1002/adma.202311256": 177,
     "10.1149/2754-2734/acff0b": 15,
     "10.1021/acsenergylett.3c00366": 323,
     "10.1002/cmtd.202200042": 41,
@@ -188,25 +188,25 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.58
+      "field_citation_ratio": 8.57
     },
     "10.1002/cssc.202301926": {
-      "times_cited": 47,
-      "recent_citations": 41,
+      "times_cited": 48,
+      "recent_citations": 42,
       "relative_citation_ratio": 1.96,
-      "field_citation_ratio": 7.71
+      "field_citation_ratio": 7.86
     },
     "10.1002/adma.202311256": {
-      "times_cited": 176,
-      "recent_citations": 148,
+      "times_cited": 177,
+      "recent_citations": 149,
       "relative_citation_ratio": 7.71,
-      "field_citation_ratio": 30.35
+      "field_citation_ratio": 30.5
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
       "recent_citations": 11,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 2.37
+      "field_citation_ratio": 2.36
     },
     "10.1021/acsenergylett.3c00366": {
       "times_cited": 323,
@@ -236,7 +236,7 @@
       "times_cited": 142,
       "recent_citations": 81,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 17.03
+      "field_citation_ratio": 17.02
     },
     "10.1016/j.snb.2021.131334": {
       "times_cited": 30,
@@ -272,7 +272,7 @@
       "times_cited": 114,
       "recent_citations": 50,
       "relative_citation_ratio": 1.66,
-      "field_citation_ratio": 10.15
+      "field_citation_ratio": 10.14
     },
     "10.1016/j.isci.2021.102342": {
       "times_cited": 19,
