@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T07:54:38.592Z",
+  "lastUpdated": "2026-12-18T07:31:00.788Z",
   "source": "Dimensions Metrics API",
   "doiCount": 64,
   "loadedCount": 64,
@@ -188,7 +188,7 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.52
+      "field_citation_ratio": 8.51
     },
     "10.1002/cssc.202301926": {
       "times_cited": 49,
@@ -200,7 +200,7 @@
       "times_cited": 177,
       "recent_citations": 149,
       "relative_citation_ratio": 7.46,
-      "field_citation_ratio": 30.3
+      "field_citation_ratio": 30.28
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
@@ -326,7 +326,7 @@
       "times_cited": 529,
       "recent_citations": 189,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 39.88
+      "field_citation_ratio": 39.87
     },
     "10.1016/j.apcatb.2019.117824": {
       "times_cited": 33,
@@ -374,7 +374,7 @@
       "times_cited": 182,
       "recent_citations": 32,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 15.94
+      "field_citation_ratio": 15.93
     },
     "10.1002/elan.201800076": {
       "times_cited": 35,
