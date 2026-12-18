@@ -118,7 +118,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 64,
       "title": "Does Low Charge-Transfer Resistance Justify High Intrinsic Activity of Electrocatalysts?",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "ACS Electrochemistry, 2026, 2, 9, 2125–2137",
       "year": 2026,
       "type": "Tutorial",
@@ -132,7 +132,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 63,
       "title": "Addressing the Dynamic Nature of Uncompensated Resistance in Electrocatalyst Evaluation",
-      "authors": "<b><u>T. Zhang</u></b>, <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Ting Zhang</u></b>, <b><u>Weiran Zheng</u></b>*",
       "journal": "ACS Electrochemistry, 2026, 2, 10, 2481–2490",
       "year": 2026,
       "type": "Article",
@@ -149,7 +149,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 62,
       "title": "Constructive Transformation of WS<sub>2</sub> into Atomically Dispersed W−O Sites Enables Stable Photocatalysis",
-      "authors": "W. Niu, Y. Li, Z. Xu, Y. Wang, Z.-J. Zhou, M. Duan, P.-L. Ho, <b><u>W. Zheng</u></b>, X. Pan, Y. Wang, H. Fang, R.A. Taylor, X.-P. Wu, Y. Zhu, S.C.E. Tsang*",
+      "authors": "Wentian Niu^, Yiyang Li*^, Zhihang Xu^, Yifei Wang, Zi-Jian Zhou, Mengqi Duan, Ping-Luen Ho, <b><u>Weiran Zheng</u></b>, Xuelei Pan, Yanjie Wang, Huihuang Fang, Robert A. Taylor, Xin-Ping Wu*, Ye Zhu*, Shik C. E. Tsang",
       "journal": "ACS Catalysis, 2026, 16, 14, 13706–13718",
       "year": 2026,
       "type": "Article",
@@ -163,7 +163,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 61,
       "title": "Spectroelectrochemical Evolution of Fluorine-Doped Tin Oxide in Aqueous Electrolyte",
-      "authors": "<b><u>Y. Su</u></b>, <b><u>S. Chen</u></b>, <b><u>T. Zhang</u></b>, <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Yingshi Su</u></b>, <b><u>Sijie Chen</u></b>, <b><u>Ting Zhang</u></b>, <b><u>Weiran Zheng</u></b>*",
       "journal": "The Journal of Physical Chemistry C, 2026, 130, 18, 6557-6571",
       "year": 2026,
       "type": "Article",
@@ -177,7 +177,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 60,
       "title": "Seeing isn't Always Believing: Experimental and Interpretive Traps of In Situ/Operando Electrocatalysis",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "ACS Electrochemistry, 2026, 2, 5, 1127–1137",
       "year": 2026,
       "type": "Tutorial",
@@ -196,7 +196,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 59,
       "title": "Time-Resolved Analysis of the FTO Surface Dynamics in Aqueous Solution",
-      "authors": "<b><u>Y. Su</u></b>, <b><u>S. Chen</u></b>, <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Yingshi Su</u></b>, <b><u>Sijie Chen</u></b>, <b><u>Weiran Zheng</u></b>*",
       "journal": "Electrochimica Acta, 2026, 557, 148501",
       "year": 2026,
       "type": "Article",
@@ -210,7 +210,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 58,
       "title": "Probing Terra Incognita of Ni–P Catalysts: Operando Explorations during Hydrogen Evolution Reaction",
-      "authors": "S. Kong, E. Soto, J. Hong, R. Davis, E. Nelson, V. Roddatis, O.I. Lebedev, <b><u>W. Zheng</u></b>, H.W. Odhiambo, N. Oh, V. Upadhyay, N.C.M. Spera, D. Raturi, P. Singh, G. Ouyang, F.D. Vila, S.R. Bare, Y.V. Kolen'ko, D.D. Johnson, K. Kovnir*",
+      "authors": "Seongyoung Kong, Ernesto Soto, Jiyun Hong, Ryan Davis, Erik Nelson, Vladimir Roddatis, Oleg I. Lebedev, <b><u>Weiran Zheng</u></b>, Humphrey W. Odhiambo, Nakyung Oh, Vivek Upadhyay, Natalia C. M. Spera, Dhruv Raturi, Prashant Singh, Gaoyuan Ouyang, Fernando D. Vila, Simon R. Bare, Yury V. Kolen’ko, Duane D. Johnson, Kirill Kovnir*",
       "journal": "Journal of the American Chemical Society, 2026, 148, 9, 10241–10256",
       "year": 2026,
       "type": "Article",
@@ -224,7 +224,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 57,
       "title": "Electrochemical Instability of Flexible Indium Tin Oxide Film: A Time-Resolved Operando Study",
-      "authors": "<b><u>S. Chen</u></b>, <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Sijie Chen</u></b>, <b><u>Weiran Zheng</u></b>*",
       "journal": "Chemistry of Materials, 2026, 38, 4, 1651-1666",
       "year": 2026,
       "type": "Article",
@@ -245,7 +245,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 56,
       "title": "Spatiotemporal Visualisation of Electrocatalyst/Electrolyte Interfaces with Electrochemical Atomic Force Microscopy: Applications and Notes",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "Journal of Microscopy, 2026, 302 (1), 5-16",
       "year": 2026,
       "type": "Invited Review",
@@ -259,7 +259,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 55,
       "title": "Decoding Electrocatalyst Degradation Using Time-Resolved Electrochemical Impedance Analysis",
-      "authors": "<b><u>W. Zheng</u></b>*, <b><u>S. Chen</u></b>",
+      "authors": "<b><u>Weiran Zheng</u></b>*, <b><u>Sijie Chen</u></b>",
       "journal": "JACS Au, 2025, 5, 12, 6396-6409",
       "year": 2025,
       "type": "Article",
@@ -288,7 +288,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 54,
       "title": "Adsorption-enhanced Carbon Membranes Derived from Copolyimide for Ultrafast Sub-angstrom Discriminating CO<sub>2</sub> Separation",
-      "authors": "K. Wang, Z. Zhu, Y. Liu, <b><u>W. Zheng</u></b>, Z. Yuan, Z. Lin, R. Semiat, L. Shao, X. He*",
+      "authors": "Kaifang Wang, Zhongtai Zhu, Yuqi Liu, <b><u>Weiran Zheng</u></b>, Ziyi Yuan, Zhihong Lin, Raphael Semiat, Lu Shao, Xuezhong He*",
       "journal": "Science Advances, 2025, 11, eadv8650",
       "year": 2025,
       "type": "Article",
@@ -307,7 +307,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 53,
       "title": "Facet-Dependent Hydrogen Evolution Reaction on M<sub>2</sub>P (M = Ni, Co, Fe) Single Crystals",
-      "authors": "S. Kong, D. Raturi, B. Owens-Baird, <b><u>W. Zheng</u></b>, Y.V. Kolen'ko, P. Singh, D.D. Johnson, K. Kovnir*",
+      "authors": "Seongyoung Kong, Dhruv Raturi, Bryan Owens-Baird, <b><u>Weiran Zheng</u></b>, Yury V. Kolen’ko, Prashant Singh, Duane D. Johnson, Kirill Kovnir*",
       "journal": "ACS Catalysis, 2025, 15, 18723-18737",
       "year": 2025,
       "type": "Article",
@@ -321,7 +321,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 52,
       "title": "Morphological Control Synthesis of Layered Double Hydroxides for Energy Applications",
-      "authors": "<b><u>T. Zhang</u></b>, Y. Li,&nbsp;<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Ting Zhang</u></b>, Yong Li, <b><u>Weiran Zheng</u></b>*",
       "journal": "Discover Materials, 2025, 5, 191",
       "year": 2025,
       "type": "Invited Review",
@@ -335,7 +335,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 51,
       "title": "Selective Ammonia Electrooxidation on RuO<sub>2</sub>: Competitive and Synergistic Interplay between Ammonia and Hydroxide",
-      "authors": "<b><u>S. Chen</u></b>,^ <b><u>T. Zhang</u></b>,^ L. Zheng, J. Gao, X. Huang, J. Gu, C. Vogt,&nbsp;<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Sijie Chen</u></b>^, <b><u>Ting Zhang</u></b>^, Ling Zheng, Jinghao Gao, Xiaowu Huang, Jun Gu, Charlotte Vogt, <b><u>Weiran Zheng</u></b>*",
       "journal": "The Journal of Physical Chemistry C, 2025, 129, 12351-12361",
       "year": 2025,
       "type": "Invited Article",
@@ -360,7 +360,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 50,
       "title": "Upcycling Industrial Resin to Transition Metal-Modulated N-Doped Carbon Electrocatalysts for Durable Oxygen Evolution Reaction",
-      "authors": "J. Ge,^&nbsp;<b><u>J. Zhong</u></b>,^&nbsp;<b><u>S. Chen</u></b>, <b><u>Z. Wu</u></b>, Y. Li,* W. He,* <b><u>W. Zheng</u></b>*",
+      "authors": "Junwei Ge^, <b><u>Jiajing Zhong</u></b>^, <b><u>Sijie Chen</u></b>, <b><u>Zhaohan Wu</u></b>, Yong Li*, Wenjun He*, <b><u>Weiran Zheng</u></b>*",
       "journal": "ACS Applied Engineering Materials, 2025, 3, 3, 718–727",
       "year": 2025,
       "type": "Article",
@@ -374,7 +374,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 49,
       "title": "Interface Engineering with an Organic Aluminum Additive for High-Rate Sodium Metal Batteries",
-      "authors": "X. Wang, Y. Wu, Y. Zhou, <u>W. Zheng</u>, K. Zhang, X. Ma, T. Bai, D. Li,* L. Ci,* C. P. Grey, J. Lu*",
+      "authors": "Xihao Wang^, Yehui Wu^, Yuhan Zhou, <u>Weiran Zheng</u>, Kun Zhang, Xingyu Ma, Tiansheng Bai, Deping Li*, Lijie Ci*, Clare P. Grey, Jingyu Lu*",
       "journal": "Advanced Functional Materials, 2025,&nbsp;2414041",
       "year": 2025,
       "type": "Article",
@@ -388,7 +388,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 48,
       "title": "Bismuth Doping Unlocks Stability of Copper Oxides in Anodic Reaction: A Case Analysis of Glucose Electrooxidation",
-      "authors": "<b><u>J. Zhong</u></b>, J. Ge, <b><u>Z. Wu</u></b>, Q. Zhang, E. Stavrou, <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Jiajing Zhong</u></b>, Junwei Ge, <b><u>Zhaohan Wu</u></b>, Qian Zhang, Elissaios Stavrou, <b><u>Weiran Zheng</u></b>*",
       "journal": "Electrochimica Acta, 2024, 145178",
       "year": 2024,
       "type": "Article",
@@ -402,7 +402,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 47,
       "title": "Correlative In Situ Analysis of the Role of Oxygen on Ammonia Electrooxidation Selectivity on NiOOH Surfaces",
-      "authors": "<b><u>J. Chen</u></b>,^&nbsp;<b><u>S. Chen</u></b>,^ J. Gao, X. Huang, E. Stavrou, C. Vogt,* <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Jing Chen</u></b>^, <b><u>Sijie Chen</u></b>^, Jinghao Gao, Xiaowu Huang, Elissaios Stavrou, Charlotte Vogt*, <b><u>Weiran Zheng</u></b>*",
       "journal": "Journal of Catalysis, 2024, 438, 115720",
       "year": 2024,
       "type": "Article",
@@ -416,7 +416,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 46,
       "title": "Applicability of Graphite as Anodic Counter Electrode for Electrocatalyst Evaluation",
-      "authors": "<b><u>W. Zheng</u></b>,* <b><u>L. Du</u></b>",
+      "authors": "<b><u>Weiran Zheng</u></b>*, <b><u>Lijie Du</u></b>",
       "journal": "ACS Energy Letters, 2024, 9, 9, 4581–4586",
       "year": 2024,
       "type": "Viewpoint",
@@ -443,7 +443,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 45,
       "title": "Catalyst Deactivation during Water Electrolysis: Understanding and Mitigation",
-      "authors": "<b><u>L. Du</u></b>, <b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Lijie Du</u></b>, <b><u>Weiran Zheng</u></b>*",
       "journal": "APL Energy, 2024, 2(2), 021501",
       "year": 2024,
       "type": "Review",
@@ -462,7 +462,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 44,
       "title": "Optimized Transition Metal Phosphides for Direct Seawater Electrolysis: Current Trends",
-      "authors": "Y. Li,* T. Xin, Z. Cao, <u>W. Zheng</u>, P He,* L. Y. S. Lee*",
+      "authors": "Yong Li*, Tianran Xin, Zongcheng Cao, <u>Weiran Zheng</u>, Peng He*, Lawrence Y. S. Lee*",
       "journal": "ChemSusChem, 2024, e202301926",
       "year": 2024,
       "type": "Review",
@@ -478,7 +478,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 43,
       "title": "Building Stable Anodes for High-Rate Na-Metal Batteries",
-      "authors": "X. Wang, J. Lu,* Y. Wu, <u>W. Zheng</u>, H. Zhang, T. Bai, H. Liu, D. Li,* L. Ci*",
+      "authors": "Xihao Wang, Jingyu Lu*, Yehui Wu, <u>Weiran Zheng</u>, Hongqiang Zhang, Tiansheng Bai, Hongbin Liu, Deping Li*, Lijie Ci*",
       "journal": "Advanced Materials, 2024, 36(16), 2311256",
       "year": 2024,
       "type": "Review",
@@ -494,7 +494,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 42,
       "title": "Python for Electrochemistry: A Free and All-In-One Toolset",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "ECS Advances, 2023, 2(4), 040502",
       "year": 2023,
       "type": "Review",
@@ -519,7 +519,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 41,
       "title": "iR Compensation for Electrocatalysis Studies: Considerations and Recommendations",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "ACS Energy Letters, 2023, 8, 1952-1958",
       "year": 2023,
       "type": "Viewpoint",
@@ -549,7 +549,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 40,
       "title": "Beginner's Guide to Raman Spectroelectrochemistry for Electrocatalysis Study",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "Chemistry Methods, 2023, 3(2), e202200042",
       "year": 2023,
       "type": "Tutorial",
@@ -568,7 +568,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 39,
       "title": "Single-Atom Materials as Electrochemical Sensors: Sensitivity, Selectivity, and Stability",
-      "authors": "<b><u>W. Zheng</u></b>*",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
       "journal": "Analysis & Sensing, 2023, e202200070",
       "year": 2023,
       "type": "Review",
@@ -584,7 +584,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 38,
       "title": "Observing Electrocatalytic Processes via In Situ Electrochemical Scanning Tunneling Microscopy: Latest Advances",
-      "authors": "<u>W. Zheng</u>,* L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>*, Lawrence Y. S. Lee*",
       "journal": "Chemistry - An Asian Journal, 2022, e202200384",
       "year": 2022,
       "type": "Review",
@@ -600,7 +600,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 37,
       "title": "Beyond Sonication: Advanced Exfoliation Methods for Scalable Production of 2D Materials",
-      "authors": "<u>W. Zheng</u>,* L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>*, Lawrence Y. S. Lee*",
       "journal": "Matter, 2022, 5, 515-545",
       "year": 2022,
       "type": "Review",
@@ -614,7 +614,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 36,
       "title": "Bismuth and Metal-Doped Bismuth Nanoparticles Produced by Laser Ablation for Electrochemical Glucose Sensing",
-      "authors": "<u>W. Zheng</u>, Y. Li, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>^, Yong Li^, Lawrence Y. S. Lee*",
       "journal": "Sensors and Actuators B: Chemical, 2022, 357, 131334",
       "year": 2022,
       "type": "Article",
@@ -628,7 +628,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 35,
       "title": "Chapter 5: Functionalized Covalent Organic Frameworks for Improved Energy Application",
-      "authors": "Y. Li, <u>W. Zheng</u>, L.Y.S. Lee",
+      "authors": "Yong Li, <u>Weiran Zheng</u>, Lawrence Y. S. Lee",
       "journal": "in Covalent Organic Frameworks: Chemistry, Properties, and Energy Applications for Sustainable Future, CRC Press, 2022",
       "year": 2022,
       "type": "Book Chapter",
@@ -642,7 +642,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 34,
       "title": "Chapter 1: Earth-Abundant Metal-Based Nanomaterials for Electrochemical Water Splitting",
-      "authors": "<u>W. Zheng</u>, Y. Li, L.Y.S. Lee",
+      "authors": "<u>Weiran Zheng</u>, Yong Li, Lawrence Y. S. Lee",
       "journal": "in Functional Nanomaterials: Synthesis, Properties and Applications, Wiley-VCH, 2022",
       "year": 2022,
       "type": "Book Chapter",
@@ -656,7 +656,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 33,
       "title": "Improving the Performance Stability of Direct Seawater Electrolysis: From Catalyst Design to Electrode Engineering",
-      "authors": "<u>W. Zheng</u>, L.Y.S. Lee,* K. Y. Wong*",
+      "authors": "<u>Weiran Zheng</u>, Lawrence Y. S. Lee*, Kwok-Yin Wong*",
       "journal": "Nanoscale, 2021, 13, 15177–15187",
       "year": 2021,
       "type": "Review",
@@ -670,7 +670,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 32,
       "title": "Metal-Organic Frameworks for Electrocatalysis: Catalyst or Precatalyst?",
-      "authors": "<u>W. Zheng</u>, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>, Lawrence Y. S. Lee*",
       "journal": "ACS Energy Letters, 2021, 6, 2838–2843",
       "year": 2021,
       "type": "Viewpoint",
@@ -691,7 +691,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 31,
       "title": "Interface Engineering of 2D-C<sub>3</sub>N<sub>4</sub>/NiFe-LDH Heterostructure for Highly Efficient Photocatalytic Hydrogen Evolution",
-      "authors": "J. Yan, X. Zhang, <u>W. Zheng</u>, L.Y.S. Lee*",
+      "authors": "Jia Yan^, Xiandi Zhang^, <u>Weiran Zheng</u>, Lawrence Y. S. Lee*",
       "journal": "ACS Applied Materials & Interfaces, 2021, 21, 24723",
       "year": 2021,
       "type": "Article",
@@ -705,7 +705,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 30,
       "title": "Stabilizer-Free Bismuth Nanoparticle for Selective Polyol Electrooxidation",
-      "authors": "<u>W. Zheng</u>, Y. Li, C.-S. Tsang, P.-K. So, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>, Yong Li, Chui-Shan Tsang, Pui-Kin So, Lawrence Y. S. Lee*",
       "journal": "iScience, 2021, 24, 102342",
       "year": 2021,
       "type": "Article",
@@ -719,7 +719,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 29,
       "title": "Few-Layer Tellurium: Cathodic Exfoliation and Doping for Collaborative Hydrogen Evolution",
-      "authors": "<u>W. Zheng</u>, Y. Li, M. Liu, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>^, Yong Li^, Mengjie Liu, Lawrence Y. S. Lee*",
       "journal": "Small, 2021, 17, 2007768",
       "year": 2021,
       "type": "Article",
@@ -735,7 +735,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 28,
       "title": "Interface Engineered NiFe2O4-x/NiMoO4 Nanowire Arrays for Electrochemical Oxygen Evolution",
-      "authors": "J. Choi, D. Kim, <u>W. Zheng</u>, B. Yan, Y. Li, L.Y.S. Lee,* Y. Piao*",
+      "authors": "Juhyung Choi^, Daekyu Kim^, <u>Weiran Zheng</u>, Bingyi Yan, Yong Li, Lawrence Y. S. Lee*, Yuanzhe Piao*",
       "journal": "Applied Catalysis B: Environmental, 2021, 286, 119857",
       "year": 2021,
       "type": "Article",
@@ -751,7 +751,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 27,
       "title": "TiO<sub>2</sub> Film Supported by Vertically Aligned Gold Nanorod Superlattice Array for Enhanced Photocatalytic Hydrogen Evolution",
-      "authors": "L. Hu, Y. Li, X. Peng, <u>W. Zheng</u>, L.Y.S. Lee,* P.K. Chu,* K.-Y. Wong*",
+      "authors": "Liangsheng Hu^, Yong Li^, Xiang Peng, <u>Weiran Zheng</u>, Wen Xu, Jinyang Zhu, Lawrence Y. S. Lee*, Paul K. Chu, Kwok-Yin Wong*",
       "journal": "Chemical Engineering Journal, 2021, 417, 127900",
       "year": 2021,
       "type": "Article",
@@ -765,7 +765,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 26,
       "title": "Best Practices in Using Foam-Type Electrodes for Electrocatalytic Performance Benchmark",
-      "authors": "<u>W. Zheng</u>, M. Liu, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>, Mengjie Liu, Lawrence Y. S. Lee*",
       "journal": "ACS Energy Letters, 2020, 5, 3260",
       "year": 2020,
       "type": "Viewpoint",
@@ -788,7 +788,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 25,
       "title": "Blue Order/Disorder Janus-Type TiO<sub>2</sub> Nanoparticles for Enhanced Photocatalytic Hydrogen Generation",
-      "authors": "L. Hu, Y. Li, <u>W. Zheng</u>, Y.-K. Peng, S.C.E. Tsang,* L.Y.S. Lee,* K.-Y. Wong*",
+      "authors": "Liangsheng Hu, Yong Li, <u>Weiran Zheng</u>, Yung-Kang Peng, Shik C. E. Tsang, Lawrence Y. S. Lee*, Kwok-Yin Wong*",
       "journal": "Journal of Materials Chemistry A, 2020, 8, 22828",
       "year": 2020,
       "type": "Article",
@@ -802,7 +802,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 24,
       "title": "Laser-assisted Ultrafast Exfoliation of Black Phosphorus in Liquid with Tunable Thickness for Li-ion Batteries",
-      "authors": "<u>W. Zheng</u>, J. Lee, Z. Gao, Y. Li, S. Lin, S. P. Lau, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>^, Jeongyeon Lee^, Zhi-Wen Gao, Yong Li, Shenghuang Lin, Shu P. Lau*, Lawrence Y. S. Lee*",
       "journal": "Advanced Energy Materials, 2020, 10, 1903490",
       "year": 2020,
       "type": "Article",
@@ -818,7 +818,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 23,
       "title": "Copper Phosphosulfides as a Highly Active and Stable Photocatalyst for Hydrogen Evolution Reaction",
-      "authors": "X. Zhang, K.-A Min, <u>W. Zheng</u>, J. Hwang, B. Han,* L.Y.S. Lee*",
+      "authors": "Xiandi Zhang^, Kyung-Ah Min^, <u>Weiran Zheng</u>, Jeemin Hwang, Byungchan Han*, Lawrence Y. S. Lee*",
       "journal": "Applied Catalysis B: Environmental, 2020, 273, 118927",
       "year": 2020,
       "type": "Article",
@@ -832,7 +832,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 22,
       "title": "Electrochemical Instability of Metal-Organic Frameworks: In Situ Spectroelectrochemical Investigation of the Real Active Sites",
-      "authors": "<u>W. Zheng</u>, M. Liu, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>^, Mengjie Liu^, Lawrence Y. S. Lee*",
       "journal": "ACS Catalysis, 2020, 20, 81–92",
       "year": 2020,
       "type": "Article",
@@ -853,7 +853,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 21,
       "title": "Highly Efficient Stepwise Electrochemical Degradation of Antibiotics in Water by In Situ Formed Cu(OH)<sub>2</sub> Nanorods",
-      "authors": "<u>W. Zheng</u>, C.-S. Tsang, M. Liu, L.Y. So, L.-C. Leung, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>, Chui-Shan Tsang, Lok Y. So, Mengjie Liu, Yun-Chung Leung, Lawrence Y. S. Lee*",
       "journal": "Applied Catalysis B: Environmental, 2019, 256, 117824",
       "year": 2019,
       "type": "Article",
@@ -867,7 +867,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 20,
       "title": "Surface Engineering of MoS<sub>2</sub> via Laser-induced Exfoliation in Protic Solvents",
-      "authors": "Z. Gao, M. Liu, <u>W. Zheng</u>, X. Zhang, L.Y.S. Lee*",
+      "authors": "Zhi-Wen Gao, Mengjie Liu, <u>Weiran Zheng</u>, Xiandi Zhang, Lawrence Y. S. Lee*",
       "journal": "Small, 2019, 15, 1903791",
       "year": 2019,
       "type": "Article",
@@ -881,7 +881,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 19,
       "title": "Highly Enhanced Pseudocapacitive Performance of Vanadium-doped MXenes in Neutral Electrolytes",
-      "authors": "Z. Gao, <u>W. Zheng</u>, L.Y.S. Lee*",
+      "authors": "Zhi-Wen Gao, <u>Weiran Zheng</u>, Lawrence Y. S. Lee*",
       "journal": "Small, 2019, 15, 1902649",
       "year": 2019,
       "type": "Article",
@@ -895,7 +895,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 18,
       "title": "Insights into the Transition Metal Ion-mediated Electrooxidation of Glucose in Alkaline Electrolyte",
-      "authors": "<u>W. Zheng</u>, Y. Li, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>, Yong Li, Lawrence Y. S. Lee*",
       "journal": "Electrochimica Acta, 2019, 308, 9–19",
       "year": 2019,
       "type": "Article",
@@ -909,7 +909,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 17,
       "title": "Two-Dimensional Metal-Organic Framework and Covalent-Organic Framework: Synthesis and their Energy-Related Applications",
-      "authors": "<u>W. Zheng</u>, C.-S. Tsang, L.Y.S. Lee,* K.-Y. Wong*",
+      "authors": "<u>Weiran Zheng</u>^, Chui-Shan Tsang^, Lawrence Y. S. Lee*, Kwok-Yin Wong*",
       "journal": "Materials Today Chemistry, 2019, 12, 34—60",
       "year": 2019,
       "type": "Review",
@@ -923,7 +923,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 16,
       "title": "Use of Carbon Supports with Copper Ion as a Highly Sensitive Non-Enzymatic Glucose Sensor",
-      "authors": "<u>W. Zheng</u>, Y. Li, L. Hu, L.Y.S. Lee*",
+      "authors": "<u>Weiran Zheng</u>, Yong Li, Liangsheng Hu, Lawrence Y. S. Lee*",
       "journal": "Sensors and Actuators B: Chemical, 2019, 282, 187–196",
       "year": 2019,
       "type": "Article",
@@ -937,7 +937,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 15,
       "title": "Overall Water Splitting Electrocatalysts based on 2D CoNi Metal-Organic Frameworks and Its Derivative",
-      "authors": "M. Liu, <u>W. Zheng</u>, S. Ran, S.T. Boles, L.Y.S. Lee*",
+      "authors": "Mengjie Liu, <u>Weiran Zheng</u>, Sijia Ran, Steven T. Boles, Lawrence Y. S. Lee*",
       "journal": "Advanced Materials Interfaces, 2018, 5, 1800849",
       "year": 2018,
       "type": "Article",
@@ -953,7 +953,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 14,
       "title": "Ni/Co-Based Nanosheet Arrays for Efficient Oxygen Evolution Reaction",
-      "authors": "Y. Li, L. Hu, <u>W. Zheng</u>, X. Peng, M. Liu, P. K. Chu,* L. Y. S. Lee*",
+      "authors": "Yong Li^, Liangsheng Hu^, <u>Weiran Zheng</u>, Xiang Peng, Mengjie Liu, Paul K. Chu*, Lawrence Y. S. Lee*",
       "journal": "Nano Energy, 2018, 52, 360—368",
       "year": 2018,
       "type": "Article",
@@ -967,7 +967,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 13,
       "title": "Cu<sup>2+</sup>-doped Carbon Nitride/MWCNT as an Electrochemical Glucose Sensor",
-      "authors": "<u>W. Zheng</u>, Y. Li, M. Liu, C.-S. Tsang, L.Y.S. Lee,* K.-Y. Wong*",
+      "authors": "<u>Weiran Zheng</u>^, Yong Li^, Mengjie Liu, Chui-Shan Tsang, Lawrence Y. S. Lee*, Kwok-Yin Wong*",
       "journal": "Electroanalysis, 2018, 30, 1446—1454",
       "year": 2018,
       "type": "Article",
@@ -981,7 +981,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 12,
       "title": "Cu<sup>II</sup>-mediated Ultra-efficient Electrooxidation of Glucose",
-      "authors": "<u>W. Zheng</u>, Y. Li, C.-S. Tsang, L. Hu, M. Liu, B. Huang, L.Y.S. Lee,* K.-Y. Wong*",
+      "authors": "<u>Weiran Zheng</u>, Yong Li, Chui-Shan Tsang, Liangsheng Hu, Mengjie Liu, Bolong Huang, Lawrence Y. S. Lee*, Kwok-Yin Wong*",
       "journal": "ChemElectroChem, 2017, 4, 2788—2792",
       "year": 2017,
       "type": "Article",
@@ -995,7 +995,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 11,
       "title": "Electroreduction of Carbon Dioxide to Formic Acid and Methanol over a Palladium/Polyaniline Catalyst in Acidic Solution: A Study of the Palladium Size Effect",
-      "authors": "<u>W. Zheng</u>, H.W. Man, L. Ye,* S.C.E. Tsang*",
+      "authors": "<u>Weiran Zheng</u>, Ho W. Man, Lin Ye*, Shik C. E. Tsang*",
       "journal": "Energy Technology, 2017, 5, 937—944",
       "year": 2017,
       "type": "Article",
@@ -1009,7 +1009,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 10,
       "title": "Quantitative Differences in Sulfur Poisoning Phenomena over Ruthenium and Palladium: An Attempt to Deconvolute Geometric and Electronic Poisoning Effects Using Model Catalysts",
-      "authors": "A. Kolpin, G. Jones, S. Jones, <u>W. Zheng</u>, J. Cookson, A. PE York, P. J Collier, S.C.E. Tsang*",
+      "authors": "Amy Kolpin, Glenn Jones, Simon Jones, <u>Weiran Zheng</u>, James Cookson, Andrew P. E. York, Paul J. Collier, Shik C. E. Tsang*",
       "journal": "ACS Catalysis, 2017, 7, 592—605",
       "year": 2017,
       "type": "Article",
@@ -1023,7 +1023,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 9,
       "title": "A Tunable Metal-Polyaniline Interface for Efficient Carbon Dioxide Electro-Reduction to Formic Acid and Methanol in Aqueous Solution",
-      "authors": "<u>W. Zheng</u>, S. Nayak, W. Yuan, Z. Zeng, X. Hong, K.A. Vincent, S.C.E. Tsang*",
+      "authors": "<u>Weiran Zheng</u>, Simantini Nayak, Weizi Yuan, Zhiyan Zeng, Xinlin Hong, Kylie A. Vincent, Shik C. E. Tsang*",
       "journal": "Chemical Communications, 2016, 52, 13901—13904",
       "year": 2016,
       "type": "Article",
@@ -1037,7 +1037,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 8,
       "title": "Copper Nanoparticles/Polyaniline/Graphene Composite as a Highly Sensitive Electrochemical Glucose Sensor",
-      "authors": "<u>W. Zheng</u>, L. Hu, L.Y.S. Lee, K.-Y. Wong*",
+      "authors": "<u>Weiran Zheng</u>, Liangsheng Hu, Lawrence Y. S. Lee*, Kwok-Yin Wong*",
       "journal": "Journal of Electroanalytical Chemistry, 2016, 781, 155—160",
       "year": 2016,
       "type": "Article",
@@ -1051,7 +1051,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 7,
       "title": "Probing the Size and Shape Effects of Cubic- and Spherical-Shaped Palladium Nanoparticles in the Electrooxidation of Formic Acid",
-      "authors": "<u>W. Zheng</u>, J. Qu, X. Hong, K. Tedsree, S.C.E. Tsang*",
+      "authors": "<u>Weiran Zheng</u>, Jin Qu, Xinlin Hong, Karaked Tedsree, Shik C. E. Tsang*",
       "journal": "ChemCatChem, 2015, 7, 3826—3831",
       "year": 2015,
       "type": "Article",
@@ -1065,7 +1065,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 6,
       "title": "Dual Doping Effects (Site Blockage and Electronic Promotion) Imposed by Adatoms on Pd Nanocrystals for Catalytic Hydrogen Production",
-      "authors": "S. Jones, S.M. Fairclough, M. Gordon-Brown, <u>W. Zheng</u>, A. Kolpin, B. Pang, W.C.H. Kuo, J.M. Smith, S.C.E. Tsang*",
+      "authors": "Simon Jones, Simon M. Fairclough, Maxwell Gordon-Brown, <u>Weiran Zheng</u>, Amy Kolpin, Bo Pang, Winson C. H. Kuo, Jason M. Smith, Shik C. E. Tsang*",
       "journal": "Chemical Communications, 2015, 51, 46-49",
       "year": 2015,
       "type": "Article",
@@ -1079,7 +1079,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 5,
       "title": "Enhanced Photocatalytic Hydrogen Evolution from Water by Niobate Single Molecular Sheets and Ensembles",
-      "authors": "K. Nakagawa, T. Jia, <u>W. Zheng</u>, S. M. Fairclough, M. Katoh, S. Sugiyama, S.C.E. Tsang*",
+      "authors": "Keizo Nakagawa, Tiantian Jia, <u>Weiran Zheng</u>, Simon M. Fairclough, Masahiro Katoh, Shigeru Sugiyama, Shik C. E. Tsang*",
       "journal": "Chemical Communications, 2014, 50, 13702-13705",
       "year": 2014,
       "type": "Article",
@@ -1093,7 +1093,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 4,
       "title": "Photo and Electronic Excitation for Low Temperature Catalysis Over Metal Nanoparticles using an Organic Semiconductor",
-      "authors": "<u>W. Zheng</u>, S. Jones, X. Hong, S.C.E. Tsang*",
+      "authors": "<u>Weiran Zheng</u>, Simon Jones, Xinlin Hong, Shik C. E. Tsang*",
       "journal": "RSC Advances, 2014, 4, 88, 47488-47496",
       "year": 2014,
       "type": "Article",
@@ -1107,7 +1107,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 3,
       "title": "Palladium on Iron Oxide Nanoparticles: The Morphological Effect of the Support in Glycerol Hydrogenolysis",
-      "authors": "J. Ge, Z. Zeng, F. Liao, <u>W. Zheng</u>, X. Hong, S.C.E. Tsang*",
+      "authors": "Junwei Ge, Ziyan Zeng, Fenglin Liao, <u>Weiran Zheng</u>, Xinlin Hong*, Shik C. E. Tsang*",
       "journal": "Green Chemistry, 2013, 15, 8, 2064-2069",
       "year": 2013,
       "type": "Article",
@@ -1121,7 +1121,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 2,
       "title": "Morphology‐Dependent Interactions of ZnO with Cu Nanoparticles at the Materials’ Interface in Selective Hydrogenation of CO<sub>2</sub> to CH<sub>3</sub>OH",
-      "authors": "F. Liao, Y. Huang, J. Ge, <u>W. Zheng</u>, K. Tedsree, P. Collier, X. Hong, S.C.E. Tsang*",
+      "authors": "Fenglin Liao, Yaqun Huang, Junwei Ge, <u>Weiran Zheng</u>, Karaked Tedsree, Paul Collier, Xinlin Hong*, Shik C. Tsang*",
       "journal": "Angewandte Chemie International Edition, 2011, 50, 9, 2162-2165",
       "year": 2011,
       "type": "Article",
@@ -1135,7 +1135,7 @@ window.CONCEPT_CONTENT = {
     {
       "number": 1,
       "title": "Temperature and Solvent-Dependent Morphological Sol Gel Transformation: An In Situ Microscopic Observation",
-      "authors": "Y. Huang, F. Liao, <u>W. Zheng</u>, X. Liu, X. Wu, X. Hong, S.C.E. Tsang*",
+      "authors": "Yaqun Huang, Fenglin Liao, <u>Weiran Zheng</u>, Xiulan Liu, Xiaojun Wu, Xinlin Hong*, Shik C. Tsang*",
       "journal": "Langmuir, 2010, 26, 5, 3106-3114",
       "year": 2010,
       "type": "Article",
