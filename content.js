@@ -105,7 +105,7 @@ window.CONCEPT_CONTENT = {
       "number": 65,
       "title": "Multimodal Operando Measurements for Degradation Analysis and Lifetime Prediction of Electrocatalysts",
       "authors": "<b><u>Weiran Zheng</u></b>*",
-      "journal": "JACS Au, 2026, online",
+      "journal": "JACS Au, 2026, accepted",
       "year": 2026,
       "type": "Perspective",
       "doi": "",
