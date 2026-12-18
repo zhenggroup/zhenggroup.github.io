@@ -102,6 +102,20 @@ window.CONCEPT_CONTENT = {
 ],
   "publications": [
     {
+      "number": 65,
+      "title": "Multimodal Operando Measurements for Degradation Analysis and Lifetime Prediction of Electrocatalysts",
+      "authors": "<b><u>Weiran Zheng</u></b>*",
+      "journal": "JACS Au, 2026, online",
+      "year": 2026,
+      "type": "Perspective",
+      "doi": "",
+      "image": "img/multimodal-operando-jacs-au-toc.png",
+      "imageAlt": "Operando measurements of structure, chemistry and activity inform a kinetic model of electrocatalyst degradation and a forecast of catalyst lifetime.",
+      "comments": [],
+      "featuredIn": [],
+      "pdfLink": ""
+    },
+    {
       "number": 64,
       "title": "Does Low Charge-Transfer Resistance Justify High Intrinsic Activity of Electrocatalysts?",
       "authors": "<b><u>W. Zheng</u></b>*",

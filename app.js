@@ -130,11 +130,12 @@
       const typeName = language === 'zh' ? (publicationTypeZh[p.type] || p.type) : p.type?.toLowerCase();
       const typeBadge = p.type ? `<span class="paper-type-badge" title="${language === 'zh' ? '论文类型' : 'Publication type'}"><span class="paper-type-symbol" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 1.5h5.7l3.3 3.3v9.7h-9z M9 1.75v3.5h3.25 M5.9 8h4.2 M5.9 10.7h4.2"/></svg></span><span class="paper-type-value">${escape(typeName)}</span></span>` : '';
       const badgeDoi = p.dimensionsDoi || p.doi;
+      const dimensionsBadge = badgeDoi ? `<span class="dimensions-badge-inline" aria-label="Dimensions citations"><span class="__dimensions_badge_embed__" data-doi="${escape(badgeDoi)}" data-style="small_rectangle" data-legend="hover-bottom"></span></span>` : '';
       const legacyAnchor = 'pub-' + (p.anchor || p.doi || p.title).toLowerCase().replace(/<[^>]*>/g,'').replace(/&[a-z0-9#]+;/gi,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
       const eraHeading = Number(number) <= 35 && !beforeGTIITShown
         ? '<h3 class="publication-era-heading" id="before-gtiit">' + (language === 'zh' ? '加入广东以色列理工学院之前' : 'Before GTIIT') + '</h3>' : '';
       if (Number(number) <= 35) beforeGTIITShown = true;
-      return `${eraHeading}<article class="publication-card${p.image ? '' : ' no-image'}" id="paper-${number}" aria-labelledby="paper-title-${number}">${p.image ? `<button type="button" class="publication-image toc-open" data-paper-number="${number}" aria-haspopup="dialog" aria-label="${escape((language === 'zh' ? '放大 TOC 图：' : 'Enlarge TOC: ') + plain(p.title))}"><img src="${safeURL(p.image)}" alt="${escape(p.imageAlt || plain(p.title))}" loading="lazy" width="500" height="280"></button>` : ''}<div class="publication-copy" id="${escape(legacyAnchor)}"><span class="publication-number">${number}.</span><h3 id="paper-title-${number}">${inlineHTML(p.title)}</h3><p class="paper-authors">${inlineHTML(p.authors)}</p><p class="paper-citation">${publicationCitation(p)}</p>${p.comments?.length ? `<div class="paper-notes">${p.comments.map(note=>`<p>${escape(note)}</p>`).join('')}</div>` : ''}${p.featuredIn?.length ? `<div class="paper-related">${p.featuredIn.map(link=>`<a href="${safeURL(link.url)}"${external(link.url)}>${escape(link.text)} ↗</a>`).join('')}</div>` : ''}<div class="paper-bottom"><span class="paper-identifiers"><span class="dimensions-badge-inline" aria-label="Dimensions citations"><span class="__dimensions_badge_embed__" data-doi="${escape(badgeDoi)}" data-style="small_rectangle" data-legend="hover-bottom"></span></span>${doiBadge}${typeBadge}</span></div></div></article>`;
+      return `${eraHeading}<article class="publication-card${p.image ? '' : ' no-image'}" id="paper-${number}" aria-labelledby="paper-title-${number}">${p.image ? `<button type="button" class="publication-image toc-open" data-paper-number="${number}" aria-haspopup="dialog" aria-label="${escape((language === 'zh' ? '放大 TOC 图：' : 'Enlarge TOC: ') + plain(p.title))}"><img src="${safeURL(p.image)}" alt="${escape(p.imageAlt || plain(p.title))}" loading="lazy" width="500" height="280"></button>` : ''}<div class="publication-copy" id="${escape(legacyAnchor)}"><span class="publication-number">${number}.</span><h3 id="paper-title-${number}">${inlineHTML(p.title)}</h3><p class="paper-authors">${inlineHTML(p.authors)}</p><p class="paper-citation">${publicationCitation(p)}</p>${p.comments?.length ? `<div class="paper-notes">${p.comments.map(note=>`<p>${escape(note)}</p>`).join('')}</div>` : ''}${p.featuredIn?.length ? `<div class="paper-related">${p.featuredIn.map(link=>`<a href="${safeURL(link.url)}"${external(link.url)}>${escape(link.text)} ↗</a>`).join('')}</div>` : ''}<div class="paper-bottom"><span class="paper-identifiers">${dimensionsBadge}${doiBadge}${typeBadge}</span></div></div></article>`;
     }).join('');
     grid.querySelectorAll('[data-paper-number]').forEach(button=>button.addEventListener('click',()=>{const paper = content.publications.find(p=>String(p.number) === button.dataset.paperNumber);if(paper) openImage({image:paper.image,alt:paper.imageAlt,title:plain(paper.title)});}));
     // Dimensions automatically handles initial load; refresh after filters or language changes.
@@ -142,8 +143,8 @@
     if ($('#empty-state')) $('#empty-state').hidden = selected.length > 0;
     if ($('#publication-count')) $('#publication-count').textContent = language === 'zh' ? `显示 ${selected.length} 篇论文，共 ${content.publications.length} 篇` : `${selected.length} of ${content.publications.length} publications`;
   }
-  const publicationTypeZh = {Article:'研究论文','Invited Article':'特邀研究论文',Review:'综述','Invited Review':'特邀综述',Viewpoint:'观点文章',Tutorial:'教程','Book Chapter':'书籍章节'};
-  const typeGroups = {'Article':'article','Invited Article':'article','Review':'review','Invited Review':'review','Viewpoint':'perspective','Tutorial':'perspective','Book Chapter':'chapter'};
+  const publicationTypeZh = {Article:'研究论文','Invited Article':'特邀研究论文',Review:'综述','Invited Review':'特邀综述',Viewpoint:'观点文章',Perspective:'观点文章',Tutorial:'教程','Book Chapter':'书籍章节'};
+  const typeGroups = {'Article':'article','Invited Article':'article','Review':'review','Invited Review':'review','Viewpoint':'perspective','Perspective':'perspective','Tutorial':'perspective','Book Chapter':'chapter'};
   const typeLabels = {all:['All types','全部类型'],article:['Articles','研究论文'],review:['Reviews','综述'],perspective:['Perspectives & tutorials','观点与教程'],chapter:['Book chapters','书籍章节']};
   const typeGroup = paper => typeGroups[paper.type] || 'article';
   function populateTypes() {
@@ -193,13 +194,16 @@
     const limit = Number(list.dataset.limit) || 4;
     list.innerHTML = content.publications.slice(0, limit).map((paper, index) => {
       const number = paper.number ?? content.publications.length - index;
-      return `<li><a class="home-paper" href="${safeURL('publications.html#paper-' + number)}">
+      const summary = `
         ${paper.image ? `<img src="${safeURL(paper.image)}" alt="" width="90" height="66" loading="lazy" decoding="async">` : ''}
         <span class="home-paper-copy">
           <span class="home-item-meta">${publicationCitation(paper, { journalAndYearOnly: true })}</span>
           <span class="home-item-title" lang="en">${inlineHTML(paper.title)}</span>
         </span>
-      </a></li>`;
+      `;
+      return paper.doi
+        ? `<li><a class="home-paper" href="${safeURL('publications.html#paper-' + number)}">${summary}</a></li>`
+        : `<li><span class="home-paper">${summary}</span></li>`;
     }).join('');
   }
   function addResourceJump() {
