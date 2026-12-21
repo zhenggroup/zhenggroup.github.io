@@ -532,6 +532,10 @@ window.CONCEPT_CONTENT = {
       ],
       "featuredIn": [
         {
+          "text": "Cited in CEN Workshop Agreement CWA 18302:2026 (§ 4.3.2, Note 1)",
+          "url": "https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/RI/2026/cwa18302_2026.pdf#page=12"
+        },
+        {
           "text": "special collection: Tutorials in Electrochemistry: Electrocatalysis",
           "url": "https://pubs.acs.org/collection/277/Tutorials-in-Electrochemistry-Electrocatalysis"
         },
