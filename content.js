@@ -1153,6 +1153,29 @@ window.CONCEPT_CONTENT = {
   ],
   "news": [
     {
+      "id": "rising-star-in-measurement-science-2027",
+      "category": "group",
+      "date": "2026-12-22",
+      "title": {
+        "en": "Prof. Zheng named a 2027 Rising Star in Measurement Science",
+        "zh": "郑蔚然副教授获选《ACS Measurement Science Au》2027年度测量科学新星"
+      },
+      "summary": {
+        "en": "The editorial team of ACS Measurement Science Au has selected Prof. Weiran Zheng as a 2027 Rising Star in Measurement Science.",
+        "zh": "郑蔚然副教授获选《ACS Measurement Science Au》2027年度测量科学新星。"
+      },
+      "body": {
+        "en": "The editorial team of ACS Measurement Science Au has named Prof. Weiran Zheng a 2027 Rising Star in Measurement Science in recognition of his outstanding contributions to the field.",
+        "zh": "《ACS Measurement Science Au》编辑团队授予郑蔚然副教授“2027年度测量科学新星”（2027 Rising Star in Measurement Science）称号，以表彰他在测量科学领域的突出贡献。"
+      },
+      "href": "news.html#rising-star-in-measurement-science-2027",
+      "tag": {
+        "en": "Group news",
+        "zh": "课题组动态"
+      },
+      "links": []
+    },
+    {
       "id": "gcii-seed-fund-2026",
       "category": "group",
       "date": "2026-09-23",
