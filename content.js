@@ -108,7 +108,7 @@ window.CONCEPT_CONTENT = {
       "journal": "JACS Au, 2026, accepted",
       "year": 2026,
       "type": "Perspective",
-      "doi": "",
+      "doi": "10.1021/jacsau.6c01775",
       "image": "img/multimodal-operando-jacs-au-toc.png",
       "imageAlt": "Operando measurements of structure, chemistry and activity inform a kinetic model of electrocatalyst degradation and a forecast of catalyst lifetime.",
       "comments": [],
