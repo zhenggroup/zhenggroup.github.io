@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T08:19:59.310Z",
+  "lastUpdated": "2026-12-26T07:57:27.199Z",
   "source": "Dimensions Metrics API",
   "doiCount": 65,
   "loadedCount": 64,
@@ -27,7 +27,7 @@
     "10.1002/cssc.202301926": 51,
     "10.1002/adma.202311256": 181,
     "10.1149/2754-2734/acff0b": 15,
-    "10.1021/acsenergylett.3c00366": 326,
+    "10.1021/acsenergylett.3c00366": 327,
     "10.1002/cmtd.202200042": 42,
     "10.1002/anse.202200070": 8,
     "10.1002/asia.202200384": 21,
@@ -42,7 +42,7 @@
     "10.1002/smll.202007768": 22,
     "10.1016/j.apcatb.2020.119857": 233,
     "10.1016/j.cej.2020.127900": 40,
-    "10.1021/acsenergylett.0c01958": 325,
+    "10.1021/acsenergylett.0c01958": 326,
     "10.1039/D0TA06281B": 34,
     "10.1002/aenm.201903490": 78,
     "10.1016/j.apcatb.2020.118927": 42,
@@ -164,13 +164,13 @@
       "times_cited": 29,
       "recent_citations": 28,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 4.93
+      "field_citation_ratio": 4.92
     },
     "10.1016/j.electacta.2024.145178": {
       "times_cited": 4,
       "recent_citations": 4,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 0.65
+      "field_citation_ratio": 0.64
     },
     "10.1016/j.jcat.2024.115720": {
       "times_cited": 24,
@@ -188,19 +188,19 @@
       "times_cited": 38,
       "recent_citations": 34,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 8.45
+      "field_citation_ratio": 8.44
     },
     "10.1002/cssc.202301926": {
       "times_cited": 51,
       "recent_citations": 45,
       "relative_citation_ratio": 1.9,
-      "field_citation_ratio": 8.23
+      "field_citation_ratio": 8.22
     },
     "10.1002/adma.202311256": {
       "times_cited": 181,
       "recent_citations": 153,
       "relative_citation_ratio": 7.46,
-      "field_citation_ratio": 30.75
+      "field_citation_ratio": 30.7
     },
     "10.1149/2754-2734/acff0b": {
       "times_cited": 15,
@@ -209,8 +209,8 @@
       "field_citation_ratio": 2.34
     },
     "10.1021/acsenergylett.3c00366": {
-      "times_cited": 326,
-      "recent_citations": 238,
+      "times_cited": 327,
+      "recent_citations": 239,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -236,7 +236,7 @@
       "times_cited": 142,
       "recent_citations": 81,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 16.9
+      "field_citation_ratio": 16.89
     },
     "10.1016/j.snb.2021.131334": {
       "times_cited": 30,
@@ -260,7 +260,7 @@
       "times_cited": 126,
       "recent_citations": 60,
       "relative_citation_ratio": 1.58,
-      "field_citation_ratio": 10.46
+      "field_citation_ratio": 10.45
     },
     "10.1021/acsenergylett.1c01350": {
       "times_cited": 428,
@@ -290,7 +290,7 @@
       "times_cited": 233,
       "recent_citations": 66,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 23.09
+      "field_citation_ratio": 23.08
     },
     "10.1016/j.cej.2020.127900": {
       "times_cited": 40,
@@ -299,8 +299,8 @@
       "field_citation_ratio": 3.68
     },
     "10.1021/acsenergylett.0c01958": {
-      "times_cited": 325,
-      "recent_citations": 172,
+      "times_cited": 326,
+      "recent_citations": 173,
       "relative_citation_ratio": null,
       "field_citation_ratio": null
     },
@@ -308,7 +308,7 @@
       "times_cited": 34,
       "recent_citations": 5,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 2.86
+      "field_citation_ratio": 2.85
     },
     "10.1002/aenm.201903490": {
       "times_cited": 78,
@@ -320,13 +320,13 @@
       "times_cited": 42,
       "recent_citations": 10,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 3.51
+      "field_citation_ratio": 3.5
     },
     "10.1021/acscatal.9b03790": {
       "times_cited": 534,
       "recent_citations": 194,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 40.19
+      "field_citation_ratio": 40.17
     },
     "10.1016/j.apcatb.2019.117824": {
       "times_cited": 33,
@@ -374,7 +374,7 @@
       "times_cited": 182,
       "recent_citations": 32,
       "relative_citation_ratio": null,
-      "field_citation_ratio": 15.92
+      "field_citation_ratio": 15.91
     },
     "10.1002/elan.201800076": {
       "times_cited": 35,
